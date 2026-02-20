@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Funcionários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+    <h1 class="container__titulo">Cadastro de Funcionários</h1>
+
+    <div id="mensagem" class="mensagem"></div>
+
+    <div id="busca" class="busca">
+        <input type="number" id="busca__input" class="busca__input" placeholder="Buscar por ID">
+        <button onclick="buscarFuncionario()" class="busca__botao busca__botao--buscar">Buscar</button>
+        <button onclick="consultarFuncionarios()" class="busca__botao busca__botao--listar">Listar todos</button>
+    </div>
+
+    <div id="cadastro" class="cadastro">
+        <form id="cadastro__formulario" class="cadastro__formulario" onsubmit="salvarFuncionario(event)">
+            <div class="cadastro__campo">
+                <label class="cadastro__label">ID</label>
+                <input type="text" id="cadastro__input-id" class="cadastro__input" placeholder="Id" disabled>
+            </div>
+            <div class="cadastro__campo">
+                <label class="cadastro__label">Nome</label>
+                <input type="text" id="cadastro__input-nome" class="cadastro__input" placeholder="Nome">
+            </div>
+            <div class="cadastro__campo">
+                <label class="cadastro__label">Cargo</label>
+                <input type="text" id="cadastro__input-cargo" class="cadastro__input" placeholder="Cargo">
+            </div>
+            <div class="cadastro__campo">
+                <label class="cadastro__label">Salário</label>
+                <input type="text" id="cadastro__input-salario" class="cadastro__input" placeholder="Salário">
+            </div>
+            <div id="cadastro__acoes" class="cadastro__acoes">
+                <button type="submit" class="cadastro__botao cadastro__botao--enviar">Enviar</button>
+                <button type="button" onclick="limparFormulario()" class="cadastro__botao cadastro__botao--limpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+
+    <table id="tabela-funcionarios" class="tabela tabela--oculta">
+        <thead class="tabela__cabecalho">
+        <tr class="tabela__linha">
+            <th scope="col" class="tabela__titulo">ID</th>
+            <th scope="col" class="tabela__titulo">Nome</th>
+            <th scope="col" class="tabela__titulo">Cargo</th>
+            <th scope="col" class="tabela__titulo">Salario</th>
+            <th scope="col" class="tabela__titulo">Ações</th>
+        </tr>
+        </thead>
+        <tbody id="tabela__corpo" class="tabela__corpo">
+
+        </tbody>
+    </table>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
