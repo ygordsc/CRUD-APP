@@ -10,4 +10,9 @@ class CrudAppApplicationTests {
     void contextLoads() {
     }
 
+    @Test
+    void testaMetodoMain() {
+        CrudAppApplication.main(new String[]{});
+    }
+
 }
