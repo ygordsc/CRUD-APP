@@ -65,6 +65,6 @@ public class FuncionarioController {
 
         funcionarioService.editarFuncionarioDb(funcionarioEditado);
 
-        return Map.of("status", "sucesso", "mensagem", "Funcionário salvo!");
+        return Map.of("status", "sucesso", "mensagem", "Funcionário atualizado!");
     }
 }
