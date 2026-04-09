@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080"
+const API_URL = ""
 
 const inputBusca = document.getElementById("busca__input");
 const tabelaCompleta = document.getElementById("tabela-funcionarios");
@@ -84,6 +84,9 @@ async function salvarFuncionario(event) {
         await consultarFuncionarios();
         limparFormulario();
 
+        divMensagem.innerText = "Funcionário salvo com sucesso";
+        divMensagem.style.color = "green"
+
     } catch (erro) {
         divMensagem.innerText = "Não foi possível adicionar funcionário";
         console.log(erro)
@@ -96,6 +99,9 @@ async function excluirFuncionario(id) {
             method: "DELETE",
         });
         await consultarFuncionarios();
+
+        divMensagem.innerText = "Funcionário excluído com sucesso";
+        divMensagem.style.color = "green"
 
     } catch (erro) {
         divMensagem.innerText = "Não foi possível excluir funcionário";
